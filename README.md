@@ -31,8 +31,8 @@ Major_Project/
 
 1. **Clone the repo and set up the environment** (Python 3.10+ recommended):
    ```bash
-   git clone https://github.com/<your-username>/<repo-name>.git
-   cd <repo-name>
+   git clone https://github.com/ParvathyM155/retail-sales-forecasting.git
+   cd retail-sales-forecasting
    pip install -r requirements.txt
    ```
 
@@ -68,5 +68,8 @@ Major_Project/
 
 If you get an updated extract, drop it into `data/` (matching the original column names) and update
 the `pd.read_excel(...)` path at the top of the notebook, then re-run top to bottom. Everything
-downstream (dashboard, summary CSVs) is derived from what the notebook writes out, so a clean
-re-run keeps everything in sync.
+downstream (dashboard, summary CSVs) is derived from what the notebook writes out, so a clean re-run keeps everything in sync.
+
+## Author
+
+Parvathy M — [GitHub](https://github.com/ParvathyM155)
