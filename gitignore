@@ -1,6 +1,3 @@
-# Project report / PDFs (kept off GitHub)
-*.pdf
-
 # Python
 __pycache__/
 *.py[cod]
